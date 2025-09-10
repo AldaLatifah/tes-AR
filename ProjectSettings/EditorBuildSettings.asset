@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/Loading.unity
+    guid: 506a29e1d660e1a418711f521aa916fb
+  - enabled: 1
+    path: Assets/Scenes/Main Menu.unity
+    guid: fffff369ca96bfc4880715dbed55b837
+  - enabled: 1
+    path: Assets/Scenes/AR.unity
+    guid: 99c9720ab356a0642a771bea13969a05
+  - enabled: 1
+    path: Assets/Scenes/Panduan.unity
+    guid: 69ffd7df2238be24bb538ceaf6477bc9
+  - enabled: 1
+    path: Assets/Scenes/Tentang.unity
+    guid: 0cd0a8bd3b3b4a640bc3fe1eb080fde8
+  m_configObjects:
+    UnityEditor.XR.ARCore.ARCoreSettings: {fileID: 11400000, guid: d33a6050f63b2f646879afda2826383e, type: 2}
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+    com.unity.xr.arfoundation.simulation_settings: {fileID: 11400000, guid: cecbc174c4c15774da0fa783f0cdbd17, type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 35aca19bbc7907f41b761ca133419742, type: 2}
+  m_UseUCBPForAssetBundles: 0

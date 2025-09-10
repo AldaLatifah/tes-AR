@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="pir1" size="30.000000 42.325581" />
+    <ImageTarget name="nanas" size="30.000000 41.811298" />
+    <ImageTarget name="manggis" size="30.000000 43.202686" />
+    <ImageTarget name="pisang" size="30.000000 41.739132" />
+    <ImageTarget name="strawberry" size="30.000000 40.677719" />
+    <ImageTarget name="semangka" size="30.000000 42.610016" />
+    <ImageTarget name="papaya" size="30.000000 41.005585" />
+    <ImageTarget name="melon" size="30.000000 42.243328" />
+    <ImageTarget name="mangga" size="30.000000 40.873238" />
+    <ImageTarget name="kelapa" size="30.000000 41.828835" />
+    <ImageTarget name="jeruk" size="30.000000 41.754215" />
+    <ImageTarget name="ceri" size="30.000000 41.248253" />
+    <ImageTarget name="apel" size="30.000000 41.005665" />
+    <ImageTarget name="anggur" size="30.000000 41.874363" />
+  </Tracking>
+</QCARConfig>

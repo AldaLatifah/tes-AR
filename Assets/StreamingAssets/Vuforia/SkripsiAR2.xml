@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="straw" size="30.000000 42.875786" />
+    <ImageTarget name="apel" size="30.000000 41.265663" />
+    <ImageTarget name="anggur" size="30.000000 42.240952" />
+  </Tracking>
+</QCARConfig>
